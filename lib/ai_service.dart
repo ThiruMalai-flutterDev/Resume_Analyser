@@ -8,8 +8,7 @@ class AIService {
   // ─── Configuration ────────────────────────────────────────────────────────
   // Replace with your actual Anthropic API key.
   // For production, load from --dart-define or a secrets manager.
-  static const String _apiKey =
-      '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';
+  static const String _apiKey = 'sk-ant-api03-xxxxxxxxxxxxxxxx';
   // In Flutter Web, browsers block direct API calls (CORS).
   // The proxy_server.js relays requests to api.anthropic.com.
   // For production, replace with your own deployed backend URL.
